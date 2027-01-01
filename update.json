@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "dev.aston.mygo.music.tv",
-  "version_code": 20,
-  "version_name": "0.1.8",
+  "version_code": 22,
+  "version_name": "0.1.10",
   "min_sdk": 23,
-  "size": 25536327,
-  "sha256": "80ae29a2fb8635b4db4623bbc24e0e2b91f2bd9284d82b9d102f8c28041c6ce2",
+  "size": 25537175,
+  "sha256": "aac4e48e866db7cbdf4231b071f872a5004485ac4080e2b8c728b73e44bacd78",
   "certificate_sha256": "117dc57341c638a6f416ef256e0d9893bcdf7961acfc4c1b270b79bea8b6785f",
-  "download_url": "https://github.com/aston314/my-music-release/releases/download/v0.1.8/mygo-music-tv-0.1.8.apk",
-  "release_notes": "# My Music+ 0.1.8\n\n- 深绿主题的专辑和歌单等海报卡片统一为石墨黑的开放式布局：去除额外卡片底板和边框，海报焦点框贴边，保留深绿配色。\n- 统一三种主题的右上角账号登录状态点位置，增加与圆形按钮边缘的距离。\n- 保留原有设置、音乐源、账号、歌单和播放历史。\n"
+  "download_url": "https://github.com/aston314/my-music-release/releases/download/v0.1.10/mygo-music-tv-0.1.10.apk",
+  "release_notes": "# My Music+ 0.1.10\n\n- 修复 Android 启动时先显示浅色系统窗口、再切换主题的闪白现象。\n- 原生加载页与 WebView 启动背景使用已保存的淡色、深绿或石墨黑主题，网页绘制就绪后再交接；保留原有启动 Logo 动画。\n- Android 12 及以上系统启动画面采用非白色兜底背景。\n- 保留原有设置、音乐源、账号、歌单和播放历史。\n"
 }
