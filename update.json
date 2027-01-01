@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "package_name": "dev.aston.mygo.music.tv",
-  "version_code": 18,
-  "version_name": "0.1.6",
+  "version_code": 19,
+  "version_name": "0.1.7",
   "min_sdk": 23,
-  "size": 25521529,
-  "sha256": "38d9a269f30d7fb0f35de89b3747d54b68a70c7c59ca4fe20387718f1808607c",
+  "size": 25536233,
+  "sha256": "a21505c55dbf71421fd57d30f08a5a65493ee313f2a326cd7ac7bfd39b2c3cb9",
   "certificate_sha256": "117dc57341c638a6f416ef256e0d9893bcdf7961acfc4c1b270b79bea8b6785f",
-  "download_url": "https://github.com/aston314/my-music-release/releases/download/v0.1.6/mygo-music-tv-0.1.6.apk",
-  "release_notes": "# My Music+ 0.1.6\n\n- 新增石墨黑主题：深灰渐变、绿色播放控件、白色贴边焦点，播放页根据专辑封面生成轻量氛围色。保留原浅色与深绿主题。\n- 设置按 TV 规范统一，左侧分类、右侧独立滚动，系统与更新放在最后。\n- 统一更新体验：每小时检查、更新连接代理回退、版本提醒去重，保持签名与安装文件校验。\n- 修复深绿主题按钮焦点框间隙，主题选中勾居中，未选中不占位。\n- 保留现有音乐源、歌单、账号和历史记录。\n"
+  "download_url": "https://github.com/aston314/my-music-release/releases/download/v0.1.7/mygo-music-tv-0.1.7.apk",
+  "release_notes": "# My Music+ 0.1.7\n\n- 优化石墨黑主题：专辑与歌单海报取消外围边框，插件市场已安装状态使用绿色圆点，歌词译文采用主题绿色。\n- 修复设置的按钮文字水平与垂直居中，取消分类间分隔线；侧栏显示、界面语言、播放音质、播放顺序和更新连接的实际选项显示勾选标记，焦点独立。\n- 改善插件目录连接：优先尝试三个已验证可用的更新代理，延长单次等待时间，保留直连回退和最新本地缓存。\n- 保留已有主题、音乐源、账号、歌单及历史记录。\n"
 }
